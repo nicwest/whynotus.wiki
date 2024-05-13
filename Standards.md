@@ -1,0 +1,1 @@
+* [Choose Boring Technology](https://boringtechnology.club/)
